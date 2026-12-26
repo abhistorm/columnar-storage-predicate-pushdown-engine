@@ -1,0 +1,576 @@
+{
+  "dataset": {
+    "rows": 600000,
+    "seed": 42,
+    "synthetic": true,
+    "columns": [
+      "event_id",
+      "timestamp",
+      "region",
+      "device_type",
+      "status",
+      "user_id",
+      "temperature",
+      "humidity",
+      "latency_ms",
+      "is_error",
+      "note"
+    ],
+    "layout": "clustered by region, then timestamp",
+    "row_group_size": 50000,
+    "page_size": 8192,
+    "row_groups": 12
+  },
+  "files": {
+    "columnar_bytes": 13673596,
+    "csv_bytes": 42167061,
+    "columnar_vs_csv_ratio": 3.08,
+    "write_seconds": 36.94
+  },
+  "columns": {
+    "event_id": {
+      "dtype": "int",
+      "stored_bytes": 600166,
+      "bytes_per_row": 1.0,
+      "distinct": 600000,
+      "nulls": 0,
+      "whole_column_encoding_bytes": {
+        "plain": 4800000,
+        "dictionary": 6300004,
+        "rle": 5400000,
+        "delta_varint": 600000
+      },
+      "page_encodings_chosen": {
+        "delta_varint": 84
+      },
+      "plain_bytes": 4800000,
+      "compression_vs_plain": 8.0
+    },
+    "timestamp": {
+      "dtype": "int",
+      "stored_bytes": 696046,
+      "bytes_per_row": 1.16,
+      "distinct": 535607,
+      "nulls": 0,
+      "whole_column_encoding_bytes": {
+        "plain": 4800000,
+        "dictionary": 5784860,
+        "rle": 5322978,
+        "delta_varint": 695737
+      },
+      "page_encodings_chosen": {
+        "delta_varint": 84
+      },
+      "plain_bytes": 4800000,
+      "compression_vs_plain": 6.9
+    },
+    "region": {
+      "dtype": "str",
+      "stored_bytes": 968,
+      "bytes_per_row": 0.002,
+      "distinct": 8,
+      "nulls": 0,
+      "whole_column_encoding_bytes": {
+        "plain": 5400000,
+        "dictionary": 225074,
+        "rle": 96
+      },
+      "page_encodings_chosen": {
+        "rle": 84
+      },
+      "plain_bytes": 5400000,
+      "compression_vs_plain": 5578.51
+    },
+    "device_type": {
+      "dtype": "str",
+      "stored_bytes": 229284,
+      "bytes_per_row": 0.382,
+      "distinct": 6,
+      "nulls": 0,
+      "whole_column_encoding_bytes": {
+        "plain": 4899067,
+        "dictionary": 225051,
+        "rle": 4583180
+      },
+      "page_encodings_chosen": {
+        "dictionary": 84
+      },
+      "plain_bytes": 4899067,
+      "compression_vs_plain": 21.37
+    },
+    "status": {
+      "dtype": "str",
+      "stored_bytes": 1806,
+      "bytes_per_row": 0.003,
+      "distinct": 3,
+      "nulls": 0,
+      "whole_column_encoding_bytes": {
+        "plain": 1814676,
+        "dictionary": 150020,
+        "rle": 1395
+      },
+      "page_encodings_chosen": {
+        "rle": 84
+      },
+      "plain_bytes": 1814676,
+      "compression_vs_plain": 1004.8
+    },
+    "user_id": {
+      "dtype": "int",
+      "stored_bytes": 1761128,
+      "bytes_per_row": 2.935,
+      "distinct": 227485,
+      "nulls": 0,
+      "whole_column_encoding_bytes": {
+        "plain": 4800000,
+        "dictionary": 3169884,
+        "rle": 5399955,
+        "delta_varint": 1761125
+      },
+      "page_encodings_chosen": {
+        "delta_varint": 84
+      },
+      "plain_bytes": 4800000,
+      "compression_vs_plain": 2.73
+    },
+    "temperature": {
+      "dtype": "float",
+      "stored_bytes": 4653312,
+      "bytes_per_row": 7.756,
+      "distinct": 48120,
+      "nulls": 0,
+      "whole_column_encoding_bytes": {
+        "plain": 4800000,
+        "dictionary": 1584964,
+        "rle": 5399703
+      },
+      "page_encodings_chosen": {
+        "dictionary": 72,
+        "plain": 12
+      },
+      "plain_bytes": 4800000,
+      "compression_vs_plain": 1.03
+    },
+    "humidity": {
+      "dtype": "float",
+      "stored_bytes": 4800000,
+      "bytes_per_row": 8.0,
+      "distinct": 75387,
+      "nulls": 0,
+      "whole_column_encoding_bytes": {
+        "plain": 4800000,
+        "dictionary": 1878100,
+        "rle": 5399874
+      },
+      "page_encodings_chosen": {
+        "plain": 84
+      },
+      "plain_bytes": 4800000,
+      "compression_vs_plain": 1.0
+    },
+    "latency_ms": {
+      "dtype": "int",
+      "stored_bytes": 706688,
+      "bytes_per_row": 1.178,
+      "distinct": 657,
+      "nulls": 0,
+      "whole_column_encoding_bytes": {
+        "plain": 4800000,
+        "dictionary": 755259,
+        "rle": 5333940,
+        "delta_varint": 706691
+      },
+      "page_encodings_chosen": {
+        "delta_varint": 84
+      },
+      "plain_bytes": 4800000,
+      "compression_vs_plain": 6.79
+    },
+    "is_error": {
+      "dtype": "bool",
+      "stored_bytes": 48818,
+      "bytes_per_row": 0.081,
+      "distinct": 2,
+      "nulls": 0,
+      "whole_column_encoding_bytes": {
+        "plain": 600000,
+        "dictionary": 75004,
+        "rle": 48661
+      },
+      "page_encodings_chosen": {
+        "rle": 84
+      },
+      "plain_bytes": 600000,
+      "compression_vs_plain": 12.29
+    },
+    "note": {
+      "dtype": "str",
+      "stored_bytes": 94073,
+      "bytes_per_row": 0.157,
+      "distinct": 4,
+      "nulls": 539970,
+      "whole_column_encoding_bytes": {
+        "plain": 690370,
+        "dictionary": 15056,
+        "rle": 561319
+      },
+      "page_encodings_chosen": {
+        "dictionary": 84
+      },
+      "plain_bytes": 690370,
+      "compression_vs_plain": 7.34
+    }
+  },
+  "queries": {
+    "region_eq": {
+      "description": "region = 'us-east', project event_id/region/temperature",
+      "matched_rows": 75000,
+      "selectivity_pct": 12.5,
+      "oracle_verified": true,
+      "pushdown": {
+        "bytes_read": 806319,
+        "footer_bytes": 81307,
+        "pages_read": 33,
+        "pages_skipped": 219,
+        "row_groups_read": 2,
+        "row_groups_skipped": 10,
+        "rows_scanned": 82768,
+        "rows_matched": 75000,
+        "columns_read": [
+          "event_id",
+          "region",
+          "temperature"
+        ],
+        "elapsed_s": 0.28173
+      },
+      "no_pushdown_columnar": {
+        "bytes_read": 13673596,
+        "footer_bytes": 81307,
+        "pages_read": 924,
+        "pages_skipped": 0,
+        "row_groups_read": 12,
+        "row_groups_skipped": 0,
+        "rows_scanned": 600000,
+        "rows_matched": 75000,
+        "columns_read": [
+          "event_id",
+          "timestamp",
+          "region",
+          "device_type",
+          "status",
+          "user_id",
+          "temperature",
+          "humidity",
+          "latency_ms",
+          "is_error",
+          "note"
+        ],
+        "elapsed_s": 4.816561
+      },
+      "csv_row_store": {
+        "bytes_read": 42167061,
+        "rows_scanned": 600000,
+        "rows_matched": 75000,
+        "elapsed_s": 7.618385
+      },
+      "bytes_saved_vs_csv_x": 52.3,
+      "bytes_saved_vs_no_pushdown_x": 17.0,
+      "speedup_vs_csv_x": 27.0
+    },
+    "region_and_3day_window": {
+      "description": "region = 'eu-west' AND timestamp in a 3-day window",
+      "matched_rows": 7576,
+      "selectivity_pct": 1.2627,
+      "oracle_verified": true,
+      "pushdown": {
+        "bytes_read": 172347,
+        "footer_bytes": 81307,
+        "pages_read": 6,
+        "pages_skipped": 328,
+        "row_groups_read": 2,
+        "row_groups_skipped": 10,
+        "rows_scanned": 16384,
+        "rows_matched": 7576,
+        "columns_read": [
+          "event_id",
+          "region",
+          "temperature",
+          "timestamp"
+        ],
+        "elapsed_s": 0.036278
+      },
+      "no_pushdown_columnar": {
+        "bytes_read": 13673596,
+        "footer_bytes": 81307,
+        "pages_read": 924,
+        "pages_skipped": 0,
+        "row_groups_read": 12,
+        "row_groups_skipped": 0,
+        "rows_scanned": 600000,
+        "rows_matched": 7576,
+        "columns_read": [
+          "event_id",
+          "timestamp",
+          "region",
+          "device_type",
+          "status",
+          "user_id",
+          "temperature",
+          "humidity",
+          "latency_ms",
+          "is_error",
+          "note"
+        ],
+        "elapsed_s": 5.370652
+      },
+      "csv_row_store": {
+        "bytes_read": 42167061,
+        "rows_scanned": 600000,
+        "rows_matched": 7576,
+        "elapsed_s": 9.699925
+      },
+      "bytes_saved_vs_csv_x": 244.7,
+      "bytes_saved_vs_no_pushdown_x": 79.3,
+      "speedup_vs_csv_x": 267.4
+    },
+    "event_id_range_0.1pct": {
+      "description": "event_id in a 600-row range (0.1% selectivity)",
+      "matched_rows": 600,
+      "selectivity_pct": 0.1,
+      "oracle_verified": true,
+      "pushdown": {
+        "bytes_read": 99098,
+        "footer_bytes": 81307,
+        "pages_read": 3,
+        "pages_skipped": 249,
+        "row_groups_read": 1,
+        "row_groups_skipped": 11,
+        "rows_scanned": 8192,
+        "rows_matched": 600,
+        "columns_read": [
+          "event_id",
+          "latency_ms",
+          "region"
+        ],
+        "elapsed_s": 0.012144
+      },
+      "no_pushdown_columnar": {
+        "bytes_read": 13673596,
+        "footer_bytes": 81307,
+        "pages_read": 924,
+        "pages_skipped": 0,
+        "row_groups_read": 12,
+        "row_groups_skipped": 0,
+        "rows_scanned": 600000,
+        "rows_matched": 600,
+        "columns_read": [
+          "event_id",
+          "timestamp",
+          "region",
+          "device_type",
+          "status",
+          "user_id",
+          "temperature",
+          "humidity",
+          "latency_ms",
+          "is_error",
+          "note"
+        ],
+        "elapsed_s": 4.387819
+      },
+      "csv_row_store": {
+        "bytes_read": 42167061,
+        "rows_scanned": 600000,
+        "rows_matched": 600,
+        "elapsed_s": 5.464142
+      },
+      "bytes_saved_vs_csv_x": 425.5,
+      "bytes_saved_vs_no_pushdown_x": 138.0,
+      "speedup_vs_csv_x": 449.9
+    },
+    "temperature_gt_30": {
+      "description": "temperature > 30 (unclustered-ish, weak pruning)",
+      "matched_rows": 35509,
+      "selectivity_pct": 5.9182,
+      "oracle_verified": true,
+      "pushdown": {
+        "bytes_read": 3362589,
+        "footer_bytes": 81307,
+        "pages_read": 156,
+        "pages_skipped": 96,
+        "row_groups_read": 9,
+        "row_groups_skipped": 3,
+        "rows_scanned": 374576,
+        "rows_matched": 35509,
+        "columns_read": [
+          "event_id",
+          "region",
+          "temperature"
+        ],
+        "elapsed_s": 1.793551
+      },
+      "no_pushdown_columnar": {
+        "bytes_read": 13673596,
+        "footer_bytes": 81307,
+        "pages_read": 924,
+        "pages_skipped": 0,
+        "row_groups_read": 12,
+        "row_groups_skipped": 0,
+        "rows_scanned": 600000,
+        "rows_matched": 35509,
+        "columns_read": [
+          "event_id",
+          "timestamp",
+          "region",
+          "device_type",
+          "status",
+          "user_id",
+          "temperature",
+          "humidity",
+          "latency_ms",
+          "is_error",
+          "note"
+        ],
+        "elapsed_s": 3.489412
+      },
+      "csv_row_store": {
+        "bytes_read": 42167061,
+        "rows_scanned": 600000,
+        "rows_matched": 35509,
+        "elapsed_s": 4.317058
+      },
+      "bytes_saved_vs_csv_x": 12.5,
+      "bytes_saved_vs_no_pushdown_x": 4.1,
+      "speedup_vs_csv_x": 2.4
+    },
+    "user_id_eq": {
+      "description": "user_id = 123456 (random column, zone maps useless)",
+      "matched_rows": 1,
+      "selectivity_pct": 0.0002,
+      "oracle_verified": true,
+      "pushdown": {
+        "bytes_read": 1850640,
+        "footer_bytes": 81307,
+        "pages_read": 86,
+        "pages_skipped": 0,
+        "row_groups_read": 12,
+        "row_groups_skipped": 0,
+        "rows_scanned": 600000,
+        "rows_matched": 1,
+        "columns_read": [
+          "event_id",
+          "region",
+          "user_id"
+        ],
+        "elapsed_s": 0.779901
+      },
+      "no_pushdown_columnar": {
+        "bytes_read": 13673596,
+        "footer_bytes": 81307,
+        "pages_read": 924,
+        "pages_skipped": 0,
+        "row_groups_read": 12,
+        "row_groups_skipped": 0,
+        "rows_scanned": 600000,
+        "rows_matched": 1,
+        "columns_read": [
+          "event_id",
+          "timestamp",
+          "region",
+          "device_type",
+          "status",
+          "user_id",
+          "temperature",
+          "humidity",
+          "latency_ms",
+          "is_error",
+          "note"
+        ],
+        "elapsed_s": 3.013305
+      },
+      "csv_row_store": {
+        "bytes_read": 42167061,
+        "rows_scanned": 600000,
+        "rows_matched": 1,
+        "elapsed_s": 3.953591
+      },
+      "bytes_saved_vs_csv_x": 22.8,
+      "bytes_saved_vs_no_pushdown_x": 7.4,
+      "speedup_vs_csv_x": 5.1
+    }
+  },
+  "selectivity_curve": [
+    {
+      "window_days": 0.25,
+      "matched_rows": 688,
+      "selectivity_pct": 0.1147,
+      "bytes_read": 162460,
+      "elapsed_ms": 25.54,
+      "pages_skipped": 332,
+      "rows_scanned": 8192
+    },
+    {
+      "window_days": 0.5,
+      "matched_rows": 1312,
+      "selectivity_pct": 0.2187,
+      "bytes_read": 162460,
+      "elapsed_ms": 24.46,
+      "pages_skipped": 332,
+      "rows_scanned": 8192
+    },
+    {
+      "window_days": 1,
+      "matched_rows": 2515,
+      "selectivity_pct": 0.4192,
+      "bytes_read": 162460,
+      "elapsed_ms": 25.08,
+      "pages_skipped": 332,
+      "rows_scanned": 8192
+    },
+    {
+      "window_days": 2,
+      "matched_rows": 4926,
+      "selectivity_pct": 0.821,
+      "bytes_read": 162460,
+      "elapsed_ms": 25.3,
+      "pages_skipped": 332,
+      "rows_scanned": 8192
+    },
+    {
+      "window_days": 4,
+      "matched_rows": 10063,
+      "selectivity_pct": 1.6772,
+      "bytes_read": 243423,
+      "elapsed_ms": 75.52,
+      "pages_skipped": 328,
+      "rows_scanned": 16384
+    },
+    {
+      "window_days": 8,
+      "matched_rows": 20112,
+      "selectivity_pct": 3.352,
+      "bytes_read": 324559,
+      "elapsed_ms": 103.42,
+      "pages_skipped": 324,
+      "rows_scanned": 24576
+    },
+    {
+      "window_days": 16,
+      "matched_rows": 40081,
+      "selectivity_pct": 6.6802,
+      "bytes_read": 495795,
+      "elapsed_ms": 188.52,
+      "pages_skipped": 312,
+      "rows_scanned": 41808
+    },
+    {
+      "window_days": 30,
+      "matched_rows": 75000,
+      "selectivity_pct": 12.5,
+      "bytes_read": 828462,
+      "elapsed_ms": 341.02,
+      "pages_skipped": 292,
+      "rows_scanned": 75424
+    }
+  ]
+}
